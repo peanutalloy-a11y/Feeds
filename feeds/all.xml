@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>My feeds (all sources)</title>
+    <link>https://peanutalloy-a11y.github.io/Feeds</link>
+    <description>My feeds (all sources)</description>
+    <language>en-au</language>
+    <ttl>10</ttl>
+    <atom:link href="https://peanutalloy-a11y.github.io/Feeds/feeds/all.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 02 Jan 2027 01:08:32 GMT</lastBuildDate>
+
+  </channel>
+</rss>
